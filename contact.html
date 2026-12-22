@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="聯繫林口高中第 24 屆 305 班級校友窗口，回報個人專業近況、投稿青春回憶資料庫或洽詢同學會相關資訊。">
+  <title>聯絡方式｜林口高中 24 屆 305</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="brand-logo" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">305</span>
+        <span>林口高中 24 屆 305</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="切換導覽選單"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="主導覽列">
+        <a href="./index.html">首頁</a>
+        <a href="./team.html">專業團隊</a>
+        <a href="./services.html">服務項目</a>
+        <a href="./contact.html" class="active" aria-current="page">聯絡方式</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. 頁面標頭 -->
+    <section class="page-header" aria-labelledby="page-heading">
+      <div class="container page-header__inner">
+        <nav class="breadcrumb" aria-label="麵包屑導覽">
+          <a href="./index.html">首頁</a>
+          <span aria-hidden="true">/</span>
+          <span>聯絡方式</span>
+        </nav>
+        <span class="eyebrow">GET IN TOUCH</span>
+        <h1 id="page-heading">聯絡方式｜與 305 保持連線</h1>
+        <p class="page-header__lead">
+          不論是更新個人近況與專長標籤、為青春回憶資料庫補上一段遺漏的故事，或詢問校友聚會資訊，都歡迎透過下方窗口與表單留言。
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. 雙欄聯絡核心區 -->
+    <section class="section" aria-labelledby="contact-form-heading">
+      <div class="container contact-layout">
+        <!-- 左欄：聯絡窗口資訊卡 -->
+        <aside class="contact-info-list" aria-labelledby="contact-info-heading">
+          <h2 id="contact-info-heading" class="sr-only">班級聯絡窗口資訊</h2>
+          <article class="info-card">
+            <span class="info-card__label">班級聯絡信箱（示範）</span>
+            <h3>校友事務與投稿窗口</h3>
+            <p>
+              <a class="info-card__link" href="mailto:lksh24th305@example.com">lksh24th305@example.com</a>
+            </p>
+            <p>適合寄送回憶照片說明、活動文字草稿或名錄修改需求。</p>
+          </article>
+
+          <article class="info-card">
+            <span class="info-card__label">校友社群連線</span>
+            <h3>班級專屬群組與同學會通知</h3>
+            <p>同學會日期、聚會地點與重大更新將優先同步於 305 班級校友群組；若您更換帳號，歡迎在右側表單註明以便重新邀請。</p>
+          </article>
+
+          <article class="info-card">
+            <span class="info-card__label">資料更新與回覆說明</span>
+            <h3>策展整理原則</h3>
+            <p>為了維持官網形象與隱私保護，所有提交的近況與回憶內容皆會先經班級策展人確認後，再統一更新至對應頁面。</p>
+          </article>
+        </aside>
+
+        <!-- 右欄：校友留言與投稿表單 -->
+        <div class="contact-form-card">
+          <h2 id="contact-form-heading">校友近況回報／回憶投稿</h2>
+          <p class="form-intro">標示「必填」之欄位請完整填寫。本表單採純前端驗證與模擬送出回饋。</p>
+
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="sender-name">姓名／暱稱 <span class="required-mark">（必填）</span></label>
+                <input
+                  id="sender-name"
+                  name="name"
+                  type="text"
+                  class="form-control"
+                  placeholder="例如：陳致遠 或 班長"
+                  autocomplete="name"
+                  required
+                  aria-describedby="error-name"
+                >
+                <span id="error-name" class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-identity">當年座號或身份（選填）</label>
+                <input
+                  id="sender-identity"
+                  name="identity"
+                  type="text"
+                  class="form-control"
+                  placeholder="例如：305-12 / 校友 或 導師"
+                >
+                <span class="field-error" aria-hidden="true"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="sender-email">電子信箱 Email <span class="required-mark">（必填）</span></label>
+                <input
+                  id="sender-email"
+                  name="email"
+                  type="email"
+                  class="form-control"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                  aria-describedby="error-email"
+                >
+                <span id="error-email" class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-topic">聯繫主旨類型</label>
+                <select id="sender-topic" name="topic" class="form-control">
+                  <option value="更新個人專業近況">更新個人專業近況</option>
+                  <option value="青春回憶資料庫投稿">青春回憶資料庫投稿</option>
+                  <option value="同學會相關詢問">同學會相關詢問</option>
+                  <option value="其他建議">其他建議</option>
+                </select>
+                <span class="field-error" aria-hidden="true"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message">訊息內容 <span class="required-mark">（必填）</span></label>
+              <textarea
+                id="sender-message"
+                name="message"
+                class="form-control"
+                placeholder="歡迎分享您目前的專業領域、想補充的 305 經典語錄，或同學會相關提議……"
+                required
+                aria-describedby="error-message"
+              ></textarea>
+              <span id="error-message" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <button class="btn btn-primary" type="submit">送出校友留言</button>
+
+            <div id="form-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 純靜態前端展示與隱私提醒 -->
+    <section class="section section-tinted" aria-labelledby="note-heading">
+      <div class="container">
+        <div class="note-box">
+          <h2 id="note-heading">靜態前端展示與隱私提醒</h2>
+          <p>
+            本網站為純靜態 HTML5、CSS3 與原生 JavaScript 打造之形象官網展示，無後端伺服器、資料庫或自動寄信功能。表單送出僅於您的瀏覽器端進行欄位驗證並顯示模擬成功訊息，不會將任何個人資訊上傳或儲存於外部空間。
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">林口高中 24 屆 305</p>
+          <p class="footer-tagline">林口高中第 24 屆 305 班 — 青春有期，記憶無期限。以溫暖膠片視角保存同窗故事與共同里程碑。</p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">快速導覽</h2>
+          <ul class="footer-links">
+            <li><a href="./index.html">首頁</a></li>
+            <li><a href="./team.html">專業團隊</a></li>
+            <li><a href="./services.html">服務項目</a></li>
+            <li><a href="./contact.html">聯絡方式</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">班級窗口</h2>
+          <ul class="footer-links">
+            <li><a href="mailto:lksh24th305@example.com">lksh24th305@example.com</a></li>
+            <li><a href="./contact.html">近況回報與回憶投稿</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 LKSH 24th Class 305</span>
+        <span>純靜態前端展示網站・溫暖懷舊膠片主題</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

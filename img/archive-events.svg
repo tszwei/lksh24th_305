@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1152 864" width="1152" height="864">
+  <defs>
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.08 0"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+    <pattern id="sprockets" width="54" height="44" patternUnits="userSpaceOnUse">
+      <rect x="14" y="10" width="26" height="24" rx="5" fill="#FFFCEC" opacity="0.9"/>
+    </pattern>
+  </defs>
+
+  <!-- Base warm cream paper -->
+  <rect width="1152" height="864" fill="#FFFCEC"/>
+
+  <!-- Contact sheet dark pine border -->
+  <rect x="44" y="44" width="1064" height="776" rx="18" fill="#1B4332"/>
+  <rect x="64" y="64" width="1024" height="42" fill="url(#sprockets)"/>
+  <rect x="64" y="758" width="1024" height="42" fill="url(#sprockets)"/>
+
+  <!-- 2x2 Film Contact Sheet Frames -->
+  <!-- Frame 1: Festival Bunting Flags -->
+  <g transform="translate(88, 130)">
+    <rect width="468" height="292" rx="8" fill="#FFFCEC"/>
+    <path d="M0 190 Q234 150 468 190 L468 292 L0 292 Z" fill="#1B4332" opacity="0.14"/>
+    <path d="M-10 42 Q234 132 478 42" fill="none" stroke="#1B4332" stroke-width="5"/>
+    <!-- Triangles -->
+    <polygon points="28,56 76,72 44,126" fill="#E07A5F"/>
+    <polygon points="86,74 136,88 106,144" fill="#1B4332"/>
+    <polygon points="146,90 198,98 168,158" fill="#E07A5F"/>
+    <polygon points="208,98 260,98 234,158" fill="#1B4332"/>
+    <polygon points="270,96 322,88 300,152" fill="#E07A5F"/>
+    <polygon points="332,86 382,72 364,136" fill="#1B4332"/>
+    <polygon points="392,68 440,52 426,116" fill="#E07A5F"/>
+    <!-- Festival stall canopy -->
+    <rect x="94" y="182" width="280" height="110" fill="#1B4332"/>
+    <path d="M74 182 L394 182 L364 148 L104 148 Z" fill="#E07A5F"/>
+    <rect x="134" y="198" width="200" height="44" fill="#FFFCEC" opacity="0.9"/>
+    <rect x="114" y="256" width="240" height="36" fill="#E07A5F" opacity="0.45"/>
+    <rect width="468" height="292" rx="8" fill="none" stroke="#1B4332" stroke-width="4" opacity="0.25"/>
+  </g>
+
+  <!-- Frame 2: Sports Day Relay Baton & Track -->
+  <g transform="translate(596, 130)">
+    <rect width="468" height="292" rx="8" fill="#E07A5F" opacity="0.22"/>
+    <rect width="468" height="292" rx="8" fill="#FFFCEC" opacity="0.5"/>
+    <!-- Track lanes -->
+    <path d="M-20 260 C160 120, 320 120, 490 260" fill="none" stroke="#E07A5F" stroke-width="24"/>
+    <path d="M-20 220 C160 80, 320 80, 490 220" fill="none" stroke="#1B4332" stroke-width="18"/>
+    <path d="M-20 184 C160 44, 320 44, 490 184" fill="none" stroke="#FFFCEC" stroke-width="8"/>
+    <!-- Relay baton -->
+    <g transform="translate(234, 152) rotate(-26)">
+      <rect x="-128" y="-22" width="256" height="44" rx="22" fill="#E07A5F" stroke="#1B4332" stroke-width="5"/>
+      <rect x="-86" y="-22" width="26" height="44" fill="#FFFCEC"/>
+      <rect x="60" y="-22" width="26" height="44" fill="#FFFCEC"/>
+      <line x1="-112" y1="-8" x2="112" y2="-8" stroke="#FFFCEC" stroke-width="3" opacity="0.5"/>
+    </g>
+    <!-- Sun circle -->
+    <circle cx="388" cy="68" r="34" fill="#E07A5F"/>
+  </g>
+
+  <!-- Frame 3: Graduation Trip Train Tickets -->
+  <g transform="translate(88, 444)">
+    <rect width="468" height="292" rx="8" fill="#1B4332" opacity="0.1"/>
+    <rect width="468" height="292" rx="8" fill="#FFFCEC" opacity="0.88"/>
+    <!-- Ticket 1 -->
+    <g transform="translate(226, 158) rotate(-11)">
+      <path d="M-168,-64 H168 V-20 A16,16 0 0 0 168,20 V64 H-168 V20 A16,16 0 0 0 -168,-20 Z" fill="#1B4332" stroke="#1B4332" stroke-width="4"/>
+      <line x1="76" y1="-58" x2="76" y2="58" stroke="#FFFCEC" stroke-width="3" stroke-dasharray="8 8"/>
+      <rect x="-136" y="-34" width="142" height="14" rx="4" fill="#FFFCEC"/>
+      <rect x="-136" y="-8" width="98" height="10" rx="4" fill="#E07A5F"/>
+      <rect x="-136" y="16" width="174" height="10" rx="4" fill="#FFFCEC" opacity="0.65"/>
+      <circle cx="122" cy="0" r="24" fill="none" stroke="#E07A5F" stroke-width="4"/>
+    </g>
+    <!-- Ticket 2 -->
+    <g transform="translate(256, 134) rotate(8)">
+      <path d="M-158,-60 H158 V-18 A15,15 0 0 0 158,18 V60 H-158 V18 A15,15 0 0 0 -158,-18 Z" fill="#E07A5F" stroke="#1B4332" stroke-width="4"/>
+      <line x1="68" y1="-54" x2="68" y2="54" stroke="#1B4332" stroke-width="3" stroke-dasharray="7 7"/>
+      <rect x="-126" y="-30" width="128" height="14" rx="4" fill="#1B4332"/>
+      <rect x="-126" y="-4" width="154" height="10" rx="4" fill="#FFFCEC"/>
+      <rect x="-126" y="18" width="92" height="10" rx="4" fill="#1B4332" opacity="0.55"/>
+      <circle cx="114" cy="0" r="22" fill="#FFFCEC"/>
+      <circle cx="114" cy="0" r="10" fill="#1B4332"/>
+    </g>
+  </g>
+
+  <!-- Frame 4: Geometric Campus Pennant & Stars -->
+  <g transform="translate(596, 444)">
+    <rect width="468" height="292" rx="8" fill="#1B4332"/>
+    <circle cx="102" cy="86" r="56" fill="#E07A5F" opacity="0.92"/>
+    <path d="M26 292 Q156 146 286 292 Z" fill="#FFFCEC" opacity="0.14"/>
+    <path d="M220 292 Q344 134 468 292 Z" fill="#E07A5F" opacity="0.3"/>
+    <!-- Pennant flag -->
+    <line x1="176" y1="42" x2="176" y2="254" stroke="#FFFCEC" stroke-width="9" stroke-linecap="round"/>
+    <polygon points="180,52 388,118 180,184" fill="#FFFCEC"/>
+    <polygon points="180,82 318,118 180,154" fill="#E07A5F"/>
+    <!-- Confetti accents -->
+    <circle cx="384" cy="56" r="10" fill="#FFFCEC"/>
+    <circle cx="422" cy="84" r="7" fill="#E07A5F"/>
+    <circle cx="352" cy="212" r="12" fill="#FFFCEC" opacity="0.85"/>
+    <rect x="64" y="198" width="66" height="20" rx="10" fill="#FFFCEC" opacity="0.85"/>
+  </g>
+
+  <!-- Subtle grain overlay -->
+  <rect width="1152" height="864" fill="#FFFCEC" opacity="0.22" filter="url(#grain)"/>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.09 0"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+
+  <!-- Warm cream base matching team-member-01 -->
+  <rect width="1024" height="1024" fill="#F6E9C8"/>
+
+  <!-- Geometric risograph backdrop -->
+  <rect x="0" y="0" width="280" height="540" fill="#1B4332"/>
+  <path d="M280 0 L1024 0 L1024 410 L280 410 Z" fill="#FFFCEC"/>
+  <circle cx="830" cy="210" r="175" fill="#E07A5F"/>
+  <circle cx="830" cy="210" r="95" fill="#F6E9C8"/>
+  <path d="M0 540 A280 280 0 0 1 280 260 L280 540 Z" fill="#E07A5F"/>
+  <rect x="640" y="410" width="384" height="614" fill="#1B4332" opacity="0.9"/>
+  <path d="M0 720 L340 410 L340 1024 L0 1024 Z" fill="#E07A5F" opacity="0.82"/>
+  <circle cx="150" cy="220" r="68" fill="#F6E9C8"/>
+  <path d="M720 620 A160 160 0 0 1 1024 620 V1024 H720 Z" fill="#E07A5F" opacity="0.85"/>
+  <!-- Abstract art leaves / brush shapes -->
+  <path d="M84 440 Q150 320 220 440 Q150 480 84 440 Z" fill="#1B4332"/>
+  <line x1="720" y1="90" x2="960" y2="90" stroke="#1B4332" stroke-width="14"/>
+  <line x1="780" y1="130" x2="980" y2="130" stroke="#1B4332" stroke-width="10"/>
+
+  <!-- Character: Academic & Arts Officer / Visual Designer -->
+  <g transform="translate(512, 540)">
+    <!-- Back hair -->
+    <path d="M-158,-215 C-175,-60 -178,105 -140,210 L140,210 C178,105 175,-60 158,-215 Z" fill="#1B4332"/>
+    <!-- Shoulders & cream cardigan over terracotta top -->
+    <path d="M-285,484 C-270,295 -200,190 -90,152 L90,152 C200,190 270,295 285,484 Z" fill="#FFFCEC" stroke="#1B4332" stroke-width="8"/>
+    <path d="M-86,152 L0,360 L86,152 Z" fill="#E07A5F" stroke="#1B4332" stroke-width="7"/>
+    <!-- Scarf / collar accent -->
+    <path d="M-108,150 Q0,215 108,150" fill="none" stroke="#1B4332" stroke-width="12" stroke-linecap="round"/>
+
+    <!-- Neck -->
+    <rect x="-42" y="68" width="84" height="106" rx="34" fill="#F2C6A0" stroke="#1B4332" stroke-width="7"/>
+    <path d="M-42,102 Q0,132 42,102" fill="#E07A5F" opacity="0.28"/>
+
+    <!-- Ears -->
+    <circle cx="-118" cy="-86" r="26" fill="#F2C6A0" stroke="#1B4332" stroke-width="7"/>
+    <circle cx="118" cy="-86" r="26" fill="#F2C6A0" stroke="#1B4332" stroke-width="7"/>
+
+    <!-- Face -->
+    <path d="M-118,-156 C-118,-28 -90,82 0,92 C90,82 118,-28 118,-156 C118,-258 64,-306 0,-306 C-64,-306 -118,-258 -118,-156 Z" fill="#F8D7B8" stroke="#1B4332" stroke-width="8"/>
+    <!-- Blush -->
+    <ellipse cx="-66" cy="-54" rx="22" ry="12" fill="#E07A5F" opacity="0.38"/>
+    <ellipse cx="66" cy="-54" rx="22" ry="12" fill="#E07A5F" opacity="0.38"/>
+
+    <!-- Bangs & hair silhouette -->
+    <path d="M-126,-156 C-128,-295 -45,-342 18,-342 C108,-342 136,-250 128,-148 C108,-202 74,-238 22,-250 C-18,-218 -72,-206 -126,-156 Z" fill="#1B4332"/>
+    <path d="M-126,-156 C-102,-232 -30,-272 28,-260 C66,-252 106,-212 128,-148" fill="none" stroke="#FFFCEC" stroke-width="3" opacity="0.25"/>
+    <!-- Small terracotta hairpin -->
+    <rect x="-102" y="-194" width="44" height="12" rx="6" transform="rotate(-18 -80 -188)" fill="#E07A5F" stroke="#1B4332" stroke-width="4"/>
+
+    <!-- Eyebrows -->
+    <path d="M-74,-126 Q-46,-142 -20,-128" fill="none" stroke="#1B4332" stroke-width="7" stroke-linecap="round"/>
+    <path d="M20,-128 Q46,-142 74,-126" fill="none" stroke="#1B4332" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- Eyes -->
+    <ellipse cx="-46" cy="-94" rx="10" ry="13" fill="#1B4332"/>
+    <ellipse cx="46" cy="-94" rx="10" ry="13" fill="#1B4332"/>
+    <circle cx="-43" cy="-99" r="3.5" fill="#FFFCEC"/>
+    <circle cx="49" cy="-99" r="3.5" fill="#FFFCEC"/>
+
+    <!-- Nose -->
+    <path d="M0,-92 L-6,-42 Q0,-34 10,-40" fill="none" stroke="#1B4332" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Gentle smile -->
+    <path d="M-32,-4 Q0,24 34,-4" fill="none" stroke="#1B4332" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- Sketchbook held in foreground -->
+    <g transform="translate(88, 336) rotate(-14)">
+      <rect x="-132" y="-96" width="264" height="220" rx="12" fill="#1B4332" stroke="#1B4332" stroke-width="8"/>
+      <rect x="-112" y="-82" width="224" height="196" rx="6" fill="#FFFCEC"/>
+      <!-- Spiral rings -->
+      <rect x="-140" y="-66" width="26" height="12" rx="6" fill="#E07A5F" stroke="#1B4332" stroke-width="3"/>
+      <rect x="-140" y="-26" width="26" height="12" rx="6" fill="#E07A5F" stroke="#1B4332" stroke-width="3"/>
+      <rect x="-140" y="14" width="26" height="12" rx="6" fill="#E07A5F" stroke="#1B4332" stroke-width="3"/>
+      <rect x="-140" y="54" width="26" height="12" rx="6" fill="#E07A5F" stroke="#1B4332" stroke-width="3"/>
+      <!-- Abstract sketch shapes -->
+      <circle cx="-26" cy="-16" r="34" fill="#E07A5F" opacity="0.8"/>
+      <polygon points="10,48 76,-34 86,54" fill="#1B4332" opacity="0.85"/>
+    </g>
+
+    <!-- Paintbrush -->
+    <g transform="translate(-148, 304) rotate(26)">
+      <rect x="-10" y="-128" width="20" height="240" rx="8" fill="#E07A5F" stroke="#1B4332" stroke-width="6"/>
+      <rect x="-11" y="-152" width="22" height="32" rx="4" fill="#FFFCEC" stroke="#1B4332" stroke-width="5"/>
+      <path d="M-12,-152 Q0,-212 16,-152 Z" fill="#1B4332"/>
+    </g>
+  </g>
+
+  <!-- Subtle risograph grain -->
+  <rect width="1024" height="1024" fill="#FFFCEC" opacity="0.2" filter="url(#grain)"/>
+</svg>
