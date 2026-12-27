@@ -448,6 +448,14 @@ p:last-child {
   aspect-ratio: 4 / 3;
 }
 
+.film-frame__media--3x2 {
+  aspect-ratio: 3 / 2;
+}
+
+.film-frame__media--3x4 {
+  aspect-ratio: 3 / 4;
+}
+
 .film-frame__media--1x1 {
   aspect-ratio: 1 / 1;
 }
@@ -862,6 +870,181 @@ p:last-child {
   margin-bottom: 0.35rem;
 }
 
+/* Class Events Photo Timeline (services.html) */
+.event-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-left: 2.5rem;
+}
+
+.event-timeline::before {
+  content: "";
+  position: absolute;
+  top: 0.75rem;
+  bottom: 0.75rem;
+  left: 0.7rem;
+  width: 3px;
+  background-color: var(--color-accent);
+  border-radius: 99px;
+}
+
+.event-timeline__item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  align-items: center;
+  gap: 1.75rem;
+  padding: 1.5rem;
+  background-color: var(--color-surface-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-film);
+  transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+}
+
+.event-timeline__item:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-film-hover);
+  border-color: var(--color-accent);
+}
+
+.event-timeline__item::before {
+  content: "";
+  position: absolute;
+  top: 2.2rem;
+  left: -2.25rem;
+  width: 1.05rem;
+  height: 1.05rem;
+  background-color: var(--color-accent);
+  border: 3px solid var(--color-secondary);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--color-primary);
+}
+
+.event-timeline__body {
+  display: flex;
+  flex-direction: column;
+}
+
+.event-timeline__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 0.65rem;
+}
+
+.event-timeline__meta .timeline-time {
+  margin-bottom: 0;
+}
+
+.event-timeline__body h3 {
+  margin-bottom: 0.5rem;
+}
+
+.event-timeline__item--gallery {
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.event-timeline__item--gallery > .film-frame__media {
+  max-width: 560px;
+}
+
+.event-timeline__item--text {
+  grid-template-columns: 1fr;
+}
+
+.event-timeline__gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  max-width: 680px;
+}
+
+.event-timeline__subsection {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px dashed var(--color-border-strong);
+}
+
+.event-timeline__subsection > .film-frame__media {
+  max-width: 460px;
+}
+
+.event-timeline__subsection > .event-gallery-row {
+  max-width: 520px;
+}
+
+.event-timeline__subtitle {
+  margin-bottom: 0;
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.event-timeline__desc {
+  margin-bottom: 0.25rem;
+  color: var(--color-primary-muted);
+}
+
+.event-gallery-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  max-width: 680px;
+}
+
+.event-gallery-row {
+  display: flex;
+  align-items: stretch;
+  gap: 0.85rem;
+}
+
+.event-photo--4x3 {
+  flex: 1.33 1 0%;
+}
+
+.event-photo--16x9 {
+  flex: 1.78 1 0%;
+}
+
+.event-photo--4x5 {
+  flex: 0.78 1 0%;
+}
+
+.event-photo--3x4 {
+  flex: 0.75 1 0%;
+}
+
+.event-photo--wide {
+  flex: 2.14 1 0%;
+}
+
+.event-timeline__posters {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  max-width: 600px;
+  align-items: start;
+}
+
+.event-poster img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.event-timeline__body p {
+  color: var(--color-primary-muted);
+}
+
 /* 13. Three-Year Milestone Timeline (services.html) */
 .timeline {
   position: relative;
@@ -1203,6 +1386,146 @@ textarea.form-control {
   color: var(--color-secondary-muted);
 }
 
+.film-frame__media img.is-zoomable {
+  cursor: zoom-in;
+}
+
+.film-frame__media img.is-zoomable:hover {
+  transform: scale(1.03);
+}
+
+.film-frame__media img.is-zoomable:focus-visible {
+  outline-offset: -3px;
+}
+
+/* Lightbox Modal */
+body.is-lightbox-open {
+  overflow: hidden;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 4.5rem;
+  background-color: rgba(27, 67, 50, 0.92);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.lightbox[hidden],
+.lightbox__nav[hidden] {
+  display: none;
+}
+
+.lightbox.is-open {
+  opacity: 1;
+}
+
+.lightbox__figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+  max-width: min(92vw, 1200px);
+  max-height: 90vh;
+  margin: 0;
+  padding: 0.75rem 0.75rem 1rem;
+  background-color: var(--color-surface-card);
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius-card);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.lightbox__img {
+  display: block;
+  max-width: 100%;
+  max-height: 76vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.lightbox__caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  padding-inline: 0.25rem;
+  font-size: 0.9375rem;
+  color: var(--color-primary);
+}
+
+.lightbox__text {
+  line-height: 1.5;
+}
+
+.lightbox__counter {
+  flex-shrink: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  padding: 0.15rem 0.55rem;
+  background-color: var(--color-accent-soft);
+  border-radius: 4px;
+}
+
+.lightbox__close,
+.lightbox__nav {
+  position: fixed;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-secondary);
+  background-color: rgba(27, 67, 50, 0.75);
+  border: 2px solid var(--color-secondary);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color var(--transition-base), border-color var(--transition-base), transform var(--transition-base);
+}
+
+.lightbox__close:hover,
+.lightbox__nav:hover {
+  background-color: var(--color-accent);
+  border-color: var(--color-secondary);
+}
+
+.lightbox__close {
+  top: 1.25rem;
+  right: 1.25rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.lightbox__nav {
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3rem;
+  height: 3rem;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.lightbox__nav:hover {
+  transform: translateY(-50%) scale(1.06);
+}
+
+.lightbox__nav--prev {
+  left: 1.25rem;
+}
+
+.lightbox__nav--next {
+  right: 1.25rem;
+}
+
 /* 17. Responsive Breakpoint (Single Mandatory Column Breakpoint: <= 768px) */
 @media (max-width: 768px) {
   :root {
@@ -1297,19 +1620,54 @@ textarea.form-control {
     width: 100%;
   }
 
-  .timeline {
+  .timeline,
+  .event-timeline {
     padding-left: 1.85rem;
   }
 
-  .timeline::before {
+  .timeline::before,
+  .event-timeline::before {
     left: 0.45rem;
+  }
+
+  .event-timeline__item {
+    grid-template-columns: 1fr;
+    gap: 1.15rem;
+    padding: 1.25rem;
+  }
+
+  .event-timeline__gallery,
+  .event-timeline__posters {
+    grid-template-columns: 1fr;
+    max-width: 100%;
+  }
+
+  .event-gallery-stack,
+  .event-timeline__item--gallery > .film-frame__media,
+  .event-timeline__subsection > .film-frame__media,
+  .event-timeline__subsection > .event-gallery-row {
+    max-width: 100%;
+  }
+
+  .event-gallery-row {
+    flex-direction: column;
+  }
+
+  .event-photo--4x3,
+  .event-photo--16x9,
+  .event-photo--4x5,
+  .event-photo--3x4,
+  .event-photo--wide {
+    flex: none;
+    width: 100%;
   }
 
   .timeline-item {
     padding: 1.25rem;
   }
 
-  .timeline-item::before {
+  .timeline-item::before,
+  .event-timeline__item::before {
     left: -1.85rem;
     top: 1.45rem;
     width: 0.9rem;
@@ -1327,5 +1685,54 @@ textarea.form-control {
   .footer-bottom {
     text-align: center;
     gap: 0.5rem;
+  }
+
+  .lightbox {
+    padding: 3.75rem 0.75rem 4.25rem;
+  }
+
+  .lightbox__figure {
+    max-width: 96vw;
+    padding: 0.5rem 0.5rem 0.85rem;
+  }
+
+  .lightbox__img {
+    max-height: 68vh;
+  }
+
+  .lightbox__caption {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.45rem;
+    font-size: 0.875rem;
+  }
+
+  .lightbox__close {
+    top: 0.75rem;
+    right: 0.75rem;
+    width: 2.5rem;
+    height: 2.5rem;
+    font-size: 1.5rem;
+  }
+
+  .lightbox__nav {
+    top: auto;
+    bottom: 0.85rem;
+    transform: none;
+    width: 2.75rem;
+    height: 2.75rem;
+    font-size: 1.65rem;
+  }
+
+  .lightbox__nav:hover {
+    transform: scale(1.06);
+  }
+
+  .lightbox__nav--prev {
+    left: calc(50% - 3.75rem);
+  }
+
+  .lightbox__nav--next {
+    right: calc(50% - 3.75rem);
   }
 }

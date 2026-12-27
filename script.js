@@ -8,6 +8,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   initMobileNav();
   highlightActiveNav();
+  initImageLightbox();
 });
 
 /**
@@ -81,6 +82,121 @@ function highlightActiveNav() {
     } else {
       link.classList.remove("active");
       link.removeAttribute("aria-current");
+    }
+  });
+}
+
+/**
+ * 3. 全站圖片燈箱放大檢視（點擊照片可開大圖、左右切換與鍵盤操作）
+ */
+function initImageLightbox() {
+  const images = Array.from(document.querySelectorAll(".film-frame__media img"));
+  if (!images.length) {
+    return;
+  }
+
+  let currentIndex = 0;
+  let lastTrigger = null;
+
+  const lightbox = document.createElement("div");
+  lightbox.className = "lightbox";
+  lightbox.setAttribute("role", "dialog");
+  lightbox.setAttribute("aria-modal", "true");
+  lightbox.setAttribute("aria-label", "照片放大檢視");
+  lightbox.hidden = true;
+
+  lightbox.innerHTML = `
+    <button class="lightbox__close" type="button" aria-label="關閉預覽">&times;</button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="上一張照片">&#8249;</button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" src="" alt="">
+      <figcaption class="lightbox__caption">
+        <span class="lightbox__text"></span>
+        <span class="lightbox__counter"></span>
+      </figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="下一張照片">&#8250;</button>
+  `;
+
+  document.body.appendChild(lightbox);
+
+  const imgEl = lightbox.querySelector(".lightbox__img");
+  const textEl = lightbox.querySelector(".lightbox__text");
+  const counterEl = lightbox.querySelector(".lightbox__counter");
+  const closeBtn = lightbox.querySelector(".lightbox__close");
+  const prevBtn = lightbox.querySelector(".lightbox__nav--prev");
+  const nextBtn = lightbox.querySelector(".lightbox__nav--next");
+
+  const hasMultiple = images.length > 1;
+  prevBtn.hidden = !hasMultiple;
+  nextBtn.hidden = !hasMultiple;
+
+  const renderImage = (index) => {
+    currentIndex = (index + images.length) % images.length;
+    const target = images[currentIndex];
+    imgEl.src = target.currentSrc || target.src;
+    imgEl.alt = target.alt || "照片預覽";
+    textEl.textContent = target.alt || "";
+    counterEl.textContent = `${currentIndex + 1} / ${images.length}`;
+  };
+
+  const openLightbox = (index, trigger) => {
+    lastTrigger = trigger;
+    renderImage(index);
+    lightbox.hidden = false;
+    document.body.classList.add("is-lightbox-open");
+    requestAnimationFrame(() => {
+      lightbox.classList.add("is-open");
+      closeBtn.focus();
+    });
+  };
+
+  const closeLightbox = () => {
+    lightbox.classList.remove("is-open");
+    document.body.classList.remove("is-lightbox-open");
+    lightbox.hidden = true;
+    imgEl.src = "";
+    if (lastTrigger) {
+      lastTrigger.focus();
+    }
+  };
+
+  images.forEach((img, index) => {
+    img.classList.add("is-zoomable");
+    img.setAttribute("tabindex", "0");
+    img.setAttribute("role", "button");
+    img.setAttribute("aria-label", img.alt ? `放大檢視：${img.alt}` : "放大檢視照片");
+
+    img.addEventListener("click", () => openLightbox(index, img));
+    img.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        openLightbox(index, img);
+      }
+    });
+  });
+
+  closeBtn.addEventListener("click", closeLightbox);
+  prevBtn.addEventListener("click", () => renderImage(currentIndex - 1));
+  nextBtn.addEventListener("click", () => renderImage(currentIndex + 1));
+
+  lightbox.addEventListener("click", (event) => {
+    if (event.target === lightbox) {
+      closeLightbox();
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (lightbox.hidden) {
+      return;
+    }
+
+    if (event.key === "Escape") {
+      closeLightbox();
+    } else if (hasMultiple && event.key === "ArrowLeft") {
+      renderImage(currentIndex - 1);
+    } else if (hasMultiple && event.key === "ArrowRight") {
+      renderImage(currentIndex + 1);
     }
   });
 }
