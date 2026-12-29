@@ -659,11 +659,70 @@ p:last-child {
   margin-block: 0.75rem 1rem;
 }
 
-/* 11. Team Cards & Mentor Spotlight */
+/* 11. Team Cards, Class Roster & Mentor Spotlight */
 .team-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: var(--gap-grid);
+}
+
+.members-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+
+.member-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0.9rem 0.9rem 1.1rem;
+  background-color: var(--color-surface-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-film);
+  transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+}
+
+.member-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-film-hover);
+  border-color: var(--color-accent);
+}
+
+.member-card .film-frame__media {
+  margin-bottom: 0.85rem;
+}
+
+.member-card h3 {
+  font-size: 1.075rem;
+  margin-bottom: 0;
+}
+
+.avatar-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  background: linear-gradient(155deg, rgba(27, 67, 50, 0.06), rgba(184, 78, 53, 0.08));
+  border-style: dashed;
+  border-color: var(--color-border-strong);
+  color: var(--color-primary-muted);
+  text-align: center;
+  padding: 1rem;
+}
+
+.avatar-placeholder__code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  letter-spacing: 0.06em;
+}
+
+.avatar-placeholder__label {
+  font-size: 0.8125rem;
+  font-weight: 600;
 }
 
 .team-card {
@@ -1579,6 +1638,11 @@ body.is-lightbox-open {
   .form-row,
   .footer-grid {
     grid-template-columns: 1fr;
+  }
+
+  .members-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.9rem;
   }
 
   /* Stack Flex Layouts Vertically */
