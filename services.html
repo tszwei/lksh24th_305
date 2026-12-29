@@ -51,7 +51,7 @@
         <span class="eyebrow">CURATED ARCHIVE</span>
         <h1 id="page-heading">金色記憶球｜305 青春回憶資料庫</h1>
         <p class="page-header__lead">
-          我們以時間軸方式梳理「班級大小事時間線」與三年里程碑，讓 305 的共同記憶不再只是零散的群組對話，而是一份值得反覆翻閱的數位年鑑。
+          我們以時間軸方式梳理「班級大小事時間線」，並收藏 305 的教室風景與轉場影片，讓共同記憶不再只是零散的群組對話，而是一份值得反覆翻閱的數位年鑑。
         </p>
       </div>
     </section>
@@ -62,11 +62,30 @@
         <div class="section-header">
           <span class="eyebrow">CLASS CHRONICLE</span>
           <h2 id="events-timeline-heading">班級大小事時間線</h2>
-          <p class="section-lead">沿著時間脈絡回顧 305 的日常、活動與重要轉折；各節點日期與內容可依實際班級紀錄隨時擴充或調整。</p>
+          <p class="section-lead">依高一、高二、高三分年級整理 305 的日常與重要活動，點擊各年級標題即可展開或收合回憶。</p>
         </div>
 
-        <!-- 可依實際日期與事件複製或修改 .event-timeline__item -->
-        <div class="event-timeline">
+        <div class="grade-controls" role="group" aria-label="年級時間線展開控制">
+          <button type="button" class="btn-chip" data-grade-action="expand">全部展開</button>
+          <button type="button" class="btn-chip" data-grade-action="collapse">全部收合</button>
+        </div>
+
+        <!-- 可依實際日期與事件複製或修改各年級 .event-timeline 內的 .event-timeline__item -->
+        <div class="grade-groups">
+          <!-- 高一｜105 班 -->
+          <details class="grade-group" open>
+            <summary class="grade-group__summary">
+              <div class="grade-group__title-wrap">
+                <span class="grade-group__tag">高一</span>
+                <span class="grade-group__title">105 班｜初遇與熱血起點</span>
+              </div>
+              <div class="grade-group__meta">
+                <span class="film-code">EVENT 01–07</span>
+                <span class="grade-group__chevron" aria-hidden="true"></span>
+              </div>
+            </summary>
+            <div class="grade-group__content">
+              <div class="event-timeline">
           <article class="event-timeline__item">
             <div class="film-frame__media film-frame__media--4x3">
               <img
@@ -333,6 +352,24 @@
             </div>
           </article>
 
+              </div>
+            </div>
+          </details>
+
+          <!-- 高二｜205 班 -->
+          <details class="grade-group">
+            <summary class="grade-group__summary">
+              <div class="grade-group__title-wrap">
+                <span class="grade-group__tag">高二</span>
+                <span class="grade-group__title">205 班｜凝聚與共同榮耀</span>
+              </div>
+              <div class="grade-group__meta">
+                <span class="film-code">EVENT 08–12</span>
+                <span class="grade-group__chevron" aria-hidden="true"></span>
+              </div>
+            </summary>
+            <div class="grade-group__content">
+              <div class="event-timeline">
           <article class="event-timeline__item event-timeline__item--gallery">
             <div class="event-timeline__body">
               <div class="event-timeline__meta">
@@ -567,6 +604,24 @@
             </div>
           </article>
 
+              </div>
+            </div>
+          </details>
+
+          <!-- 高三｜305 班 -->
+          <details class="grade-group">
+            <summary class="grade-group__summary">
+              <div class="grade-group__title-wrap">
+                <span class="grade-group__tag">高三</span>
+                <span class="grade-group__title">305 班｜並肩衝刺與啟程</span>
+              </div>
+              <div class="grade-group__meta">
+                <span class="film-code">EVENT 13–15</span>
+                <span class="grade-group__chevron" aria-hidden="true"></span>
+              </div>
+            </summary>
+            <div class="grade-group__content">
+              <div class="event-timeline">
           <article class="event-timeline__item event-timeline__item--gallery">
             <div class="event-timeline__body">
               <div class="event-timeline__meta">
@@ -590,63 +645,195 @@
               >
             </div>
           </article>
+
+          <article class="event-timeline__item event-timeline__item--gallery">
+            <div class="event-timeline__body">
+              <div class="event-timeline__meta">
+                <time class="timeline-time" datetime="P1Y">高三｜畢籌活動</time>
+                <span class="film-code">EVENT 14</span>
+              </div>
+              <h3>畢籌活動膠卷相機</h3>
+              <p>透過畢籌會的膠卷相機，在熟悉的教室與橘色 LKSH 字樣前拍下帶著底片顆粒感的大合照，替高中最後一段日常留住溫暖光影。</p>
+              <div class="timeline-tags">
+                <span class="badge">畢籌活動</span>
+                <span class="badge">膠卷相機</span>
+                <span class="badge">班級合照</span>
+              </div>
+            </div>
+            <div class="event-timeline__gallery">
+              <div class="film-frame__media film-frame__media--4x3">
+                <img
+                  src="./img/膠片/100.jpg"
+                  alt="用膠卷相機拍下全班在橘色 LKSH 立體字前的復古顆粒感合照"
+                  width="585"
+                  height="438"
+                >
+              </div>
+              <div class="film-frame__media film-frame__media--4x3">
+                <img
+                  src="./img/膠片/101.jpg"
+                  alt="用膠卷相機在 305 教室裡拍下的全班大合照"
+                  width="585"
+                  height="438"
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="event-timeline__item event-timeline__item--gallery">
+            <div class="event-timeline__body">
+              <div class="event-timeline__meta">
+                <time class="timeline-time" datetime="P1Y">高三｜畢業典禮</time>
+                <span class="film-code">EVENT 15</span>
+              </div>
+              <h3>畢業典禮</h3>
+              <p>胸前別上紅色胸花，在舞台上與第二十四屆畢業典禮背板合照，也在禮堂與導師自拍、在操場草地拍下全班大合照，笑著揮手告別一起走過的高中三年。</p>
+              <div class="timeline-tags">
+                <span class="badge">畢業典禮</span>
+                <span class="badge">師生合照</span>
+                <span class="badge">Class 305</span>
+              </div>
+            </div>
+            <div class="event-timeline__gallery">
+              <div class="film-frame__media film-frame__media--4x3">
+                <img
+                  src="./img/畢典/992.jpg"
+                  alt="林口高中第二十四屆畢業典禮舞台上，305 班全體同學與導師在背板前的大合照"
+                  width="1206"
+                  height="896"
+                >
+              </div>
+              <div class="film-frame__media film-frame__media--4x3">
+                <img
+                  src="./img/畢典/990.jpg"
+                  alt="畢業典禮當天 305 班別著紅色胸花在操場草地拍的歡樂大合照"
+                  width="1477"
+                  height="1108"
+                >
+              </div>
+              <div class="film-frame__media film-frame__media--4x3">
+                <img
+                  src="./img/畢典/991.jpg"
+                  alt="畢業典禮禮堂內導師與 305 班同學們的溫馨自拍合照"
+                  width="1477"
+                  height="1108"
+                >
+              </div>
+              <div class="film-frame__media film-frame__media--4x3">
+                <img
+                  src="./img/畢典/993.jpg"
+                  alt="畢業典禮當天 305 班女生們別著紅色胸花在操場草地比耶的合照"
+                  width="1477"
+                  height="1108"
+                >
+              </div>
+            </div>
+          </article>
+              </div>
+            </div>
+          </details>
+
+          <!-- 我們的教室 -->
+          <details class="grade-group">
+            <summary class="grade-group__summary">
+              <div class="grade-group__title-wrap">
+                <span class="grade-group__tag">教室</span>
+                <span class="grade-group__title">我們的教室｜三年 5 班的日常空間</span>
+              </div>
+              <div class="grade-group__meta">
+                <span class="film-code">5 PHOTOS</span>
+                <span class="grade-group__chevron" aria-hidden="true"></span>
+              </div>
+            </summary>
+            <div class="grade-group__content">
+              <div class="extra-group-body">
+                <p class="extra-group-desc">從門口的「三年 5 班」班牌、陽光灑落的走廊、熟悉的綠色課桌椅，到貼滿三年努力成果的榮譽榜與錦旗牆。</p>
+                <div class="event-gallery-stack">
+                  <div class="event-gallery-row">
+                    <div class="film-frame__media event-photo--4x3">
+                      <img
+                        src="./img/教室/001.jpg"
+                        alt="掛在教室門口的「三年 5 班 3rd Grade Class 5」藍色班牌"
+                        width="5712"
+                        height="4284"
+                      >
+                    </div>
+                    <div class="film-frame__media event-photo--4x3">
+                      <img
+                        src="./img/教室/002.jpg"
+                        alt="陽光灑落的紅磚走廊與三年 5 班教室門口"
+                        width="5712"
+                        height="4284"
+                      >
+                    </div>
+                  </div>
+                  <div class="event-gallery-row">
+                    <div class="film-frame__media event-photo--4x3">
+                      <img
+                        src="./img/教室/000.jpg"
+                        alt="三年 5 班教室內部與綠色課桌椅、後方黑板及木質置物櫃"
+                        width="5712"
+                        height="4284"
+                      >
+                    </div>
+                    <div class="film-frame__media event-photo--4x3">
+                      <img
+                        src="./img/教室/004.jpg"
+                        alt="三年 5 班榮譽榜白板，貼滿三年累積下來的獎狀"
+                        width="5712"
+                        height="4284"
+                      >
+                    </div>
+                  </div>
+                </div>
+                <div class="classroom-feature">
+                  <div class="film-frame__media film-frame__media--3x4">
+                    <img
+                      src="./img/教室/003.jpg"
+                      alt="教室牆上掛滿三年來的冠軍與亞軍錦旗，包含女籃三對三冠軍、大隊接力冠軍與亞軍、精神總錦標亞軍、籃球五對五亞軍與英語歌唱比賽第一名"
+                      width="4284"
+                      height="5712"
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <!-- 轉場影片 -->
+          <details class="grade-group">
+            <summary class="grade-group__summary">
+              <div class="grade-group__title-wrap">
+                <span class="grade-group__tag">影片</span>
+                <span class="grade-group__title">轉場影片｜從運動會到畢業典禮</span>
+              </div>
+              <div class="grade-group__meta">
+                <span class="film-code">VIDEO</span>
+                <span class="grade-group__chevron" aria-hidden="true"></span>
+              </div>
+            </summary>
+            <div class="grade-group__content">
+              <div class="extra-group-body">
+                <p class="extra-group-desc">影片中第一段是高一運動會拍的，最後一段是畢業典禮時拍的。</p>
+                <div class="video-frame">
+                  <video
+                    controls
+                    preload="metadata"
+                    playsinline
+                    aria-label="305 轉場影片，第一段為高一運動會拍攝，最後一段為畢業典禮拍攝"
+                  >
+                    <source src="./img/轉場影片.mp4" type="video/mp4">
+                    您的瀏覽器不支援影片播放，請改用新版瀏覽器開啟，或<a href="./img/轉場影片.mp4">點此下載影片</a>。
+                  </video>
+                </div>
+              </div>
+            </div>
+          </details>
         </div>
       </div>
     </section>
 
-    <!-- 3. 高中三年里程碑時間軸 -->
-    <section class="section section-tinted" aria-labelledby="timeline-heading">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">MILESTONE TIMELINE</span>
-          <h2 id="timeline-heading">高中三年里程碑時間軸</h2>
-          <p class="section-lead">三個階段的成長軌跡，見證我們從陌生走向並肩同行的過程。</p>
-        </div>
-
-        <div class="timeline">
-          <article class="timeline-item">
-            <time class="timeline-time" datetime="P1Y">高一｜第一學年</time>
-            <h3>初遇與破冰</h3>
-            <p>
-              剛踏入林口台地的清晨霧氣裡，大家在陌生的教室中交換第一句自我介紹。從迎新、社團博覽會到第一次段考，我們開始摸索高中生活的節奏，也悄悄種下友誼的種子。
-            </p>
-            <div class="timeline-tags">
-              <span class="badge">新生訓練</span>
-              <span class="badge">社團博覽會</span>
-              <span class="badge">初次段考</span>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <time class="timeline-time" datetime="P1Y">高二｜第二學年</time>
-            <h3>熱血與凝聚</h3>
-            <p>
-              分班後正式成為彼此熟悉的 305。園遊會的吆喝聲、運動會接力棒的交接、畢業旅行夜晚的笑鬧與班際球賽的吶喊，讓這間教室真正有了家的凝聚力。
-            </p>
-            <div class="timeline-tags">
-              <span class="badge">校慶園遊會</span>
-              <span class="badge">班際賽事</span>
-              <span class="badge">畢業旅行</span>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <time class="timeline-time" datetime="P1Y">高三｜第三學年</time>
-            <h3>並肩衝刺與畢業典禮</h3>
-            <p>
-              黑板上的倒數數字一天天變小，晚自習的燈火卻始終安靜明亮。我們互相分享筆記、彼此打氣，直到畢業典禮那天把校服簽滿名字，帶著祝福走向各自的人生章節。
-            </p>
-            <div class="timeline-tags">
-              <span class="badge">晚自習衝刺</span>
-              <span class="badge">學測應援</span>
-              <span class="badge">畢業典禮</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. 小信箱聯繫邀請 -->
+    <!-- 3. 小信箱聯繫邀請 -->
     <section class="cta-banner" aria-labelledby="services-cta-heading">
       <div class="container cta-banner__inner">
         <div class="cta-banner__content">

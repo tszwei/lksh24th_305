@@ -930,6 +930,181 @@ p:last-child {
 }
 
 /* Class Events Photo Timeline (services.html) */
+.grade-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1.25rem;
+}
+
+.btn-chip {
+  padding: 0.4rem 0.95rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  background-color: var(--color-surface-card);
+  border: 1.5px solid var(--color-border-strong);
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: background-color var(--transition-base), color var(--transition-base), border-color var(--transition-base);
+}
+
+.btn-chip:hover {
+  background-color: var(--color-primary);
+  color: var(--color-secondary);
+  border-color: var(--color-primary);
+}
+
+.grade-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.grade-group {
+  background-color: var(--color-surface-tint);
+  border: 1.5px solid var(--color-border-strong);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-film);
+  overflow: hidden;
+  transition: border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.grade-group[open] {
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-film-hover);
+}
+
+.grade-group__summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.15rem 1.5rem;
+  background-color: var(--color-surface-card);
+  cursor: pointer;
+  list-style: none;
+  transition: background-color var(--transition-base);
+}
+
+.grade-group__summary::-webkit-details-marker {
+  display: none;
+}
+
+.grade-group__summary:hover {
+  background-color: var(--color-accent-soft);
+}
+
+.grade-group[open] > .grade-group__summary {
+  border-bottom: 1.5px solid var(--color-border);
+  background-color: var(--color-primary);
+  color: var(--color-secondary);
+}
+
+.grade-group__title-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.grade-group__tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.2rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 800;
+  color: var(--color-secondary);
+  background-color: var(--color-accent);
+  border-radius: var(--radius-pill);
+  letter-spacing: 0.04em;
+}
+
+.grade-group__title {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.grade-group__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex-shrink: 0;
+}
+
+.grade-group[open] .grade-group__meta .film-code {
+  color: var(--color-secondary);
+  background-color: rgba(255, 252, 236, 0.16);
+}
+
+.grade-group__chevron {
+  position: relative;
+  width: 1.5rem;
+  height: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  transition: transform var(--transition-base);
+}
+
+.grade-group__chevron::before {
+  content: "";
+  width: 0.48rem;
+  height: 0.48rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform var(--transition-base);
+}
+
+.grade-group[open] .grade-group__chevron::before {
+  transform: translateY(2px) rotate(-135deg);
+}
+
+.grade-group__content {
+  padding: 1.75rem 1.5rem 1.75rem 1.25rem;
+}
+
+.extra-group-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  padding: 0.25rem 0.25rem 0.25rem 0.5rem;
+}
+
+.extra-group-desc {
+  margin-bottom: 0;
+  color: var(--color-primary-muted);
+  max-width: 68ch;
+}
+
+.classroom-feature {
+  max-width: 340px;
+}
+
+.video-frame {
+  max-width: 720px;
+  padding: 0.75rem;
+  background-color: var(--color-surface-card);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-film);
+}
+
+.video-frame video {
+  display: block;
+  width: 100%;
+  max-height: 70vh;
+  border-radius: 8px;
+  background-color: #000;
+}
+
 .event-timeline {
   position: relative;
   display: flex;
@@ -1687,6 +1862,23 @@ body.is-lightbox-open {
   .timeline,
   .event-timeline {
     padding-left: 1.85rem;
+  }
+
+  .grade-group__summary {
+    padding: 1rem 1.1rem;
+    align-items: flex-start;
+  }
+
+  .grade-group__title {
+    font-size: 1.075rem;
+  }
+
+  .grade-group__meta .film-code {
+    display: none;
+  }
+
+  .grade-group__content {
+    padding: 1.25rem 0.9rem;
   }
 
   .timeline::before,

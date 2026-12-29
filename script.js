@@ -9,6 +9,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initMobileNav();
   highlightActiveNav();
   initImageLightbox();
+  initGradeAccordionControls();
 });
 
 /**
@@ -198,5 +199,26 @@ function initImageLightbox() {
     } else if (hasMultiple && event.key === "ArrowRight") {
       renderImage(currentIndex + 1);
     }
+  });
+}
+
+/**
+ * 4. 班級大小事時間線：年級全部展開／全部收合按鈕
+ */
+function initGradeAccordionControls() {
+  const buttons = document.querySelectorAll("[data-grade-action]");
+  const groups = document.querySelectorAll(".grade-group");
+
+  if (!buttons.length || !groups.length) {
+    return;
+  }
+
+  buttons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const shouldOpen = btn.getAttribute("data-grade-action") === "expand";
+      groups.forEach((group) => {
+        group.open = shouldOpen;
+      });
+    });
   });
 }
